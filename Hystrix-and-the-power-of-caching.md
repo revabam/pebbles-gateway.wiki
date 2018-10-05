@@ -19,12 +19,14 @@ ElastiCache is one of Amazon's web services that is compatible with both Memcach
 
 _how to implement hystrix:_
 
-https://thepracticaldeveloper.com/2017/06/27/hystrix-fallback-with-zuul-and-spring-boot/<br>
+https://thepracticaldeveloper.com/2017/06/27/hystrix-fallback-with-zuul-and-spring-boot/
+
 _comparison of memcached and redis:_
 
 https://d0.awsstatic.com/whitepapers/performance-at-scale-with-amazon-elasticache.pdf
 
-https://www.codementor.io/rajeniitd/redis-vs-memcached-be5gg89ts<br>
+https://www.codementor.io/rajeniitd/redis-vs-memcached-be5gg89ts
+
 _overview of msa(microservice architecture):_
 
 https://wso2.com/whitepapers/microservices-in-practice-key-architectural-concepts-of-an-msa/#12
