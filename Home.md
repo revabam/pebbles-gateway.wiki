@@ -10,18 +10,21 @@ Gateway Service Zuul is fully implemented in our application. Zuul is built to e
 
 Add dependencies to the pom.xml like so: 
 
-<dependency>
-    <groupId>org.springframework.cloud</groupId>
-    <artifactId>spring-cloud-starter-zuul</artifactId>
-    <version>1.0.4.RELEASE</version>
-</dependency>
+* <dependency>
+  *  <groupId>org.springframework.cloud</groupId>
+   * <artifactId>spring-cloud-starter-zuul</artifactId>
+   * <version>1.0.4.RELEASE</version>
+* </dependency>
 
 Annotate main class with @EnableZuulproxy like so:
 
 @EnableZuulProxy
+
 @EnableEurekaClient
-@EnableSwagger2
+
+
 @SpringBootApplication
+
 public class GatewayServiceApplication {
 
 	public static void main(String[] args) {
