@@ -12,7 +12,7 @@ Memcached and Redis are two available caching systems to consider. While Memcach
 
 ElastiCache is one of Amazon's web services that is compatible with both Memcached and Redis. Using ElastiCache makes the process of deploying, operating, and scaling caching services easier.
 
-**TLDR:** Implement caching if you want to improve user experience
+**TL;DR:** Implement caching if you want to improve user experience
 
 **Resources:**<br>
 _how to implement hystrix:_
