@@ -1,6 +1,8 @@
+**TL;DR:** Caching is an essential scaling strategy - it ensures the server sends back a timely response to your user before they decide to go to another website. Additionally, if a microservice is down, having cached versions available makes for a more seamless user experience. In short, implement caching to improve your application's overall user experience.
+
 **Hystrix**
 
- Hystrix is Spring Cloud's implementation of circuit breaking. Circuit breaking is a crucial part of microservice architecture. If a service goes offline, circuit breaking will kick in and the api gateway won't even bother sending requests to the endpoints of that service. To elaborate on how circuit-breaking works - when a service is down or an exception is thrown, a fallback method is invoked to avoid a cascading effect where dependent services crash as a result. In this iteration of BAMForce, none of the microservices interact with each other - the only place where circuit breaking is implemented is between Zuul (api gateway) and each respective microservice.
+ Hystrix is Spring Cloud's implementation of circuit breaking. Circuit breaking is a crucial part of microservice architecture. If a service goes offline, circuit breaking will kick in and the api gateway won't even bother sending requests to the endpoints of that service. To elaborate on how circuit-breaking works - when a service is down or an exception is thrown, a fallback method is invoked to avoid a cascading effect where dependent services crash as a result. In this iteration of BAMForce, none of the microservices interact with each other - the only place where Hystrix is implemented is between Zuul (api gateway) and each respective microservice.
 
 **Caching**
 
@@ -12,7 +14,6 @@ Memcached and Redis are two available caching systems to consider. While Memcach
 
 ElastiCache is one of Amazon's web services that is compatible with both Memcached and Redis. Using ElastiCache makes the process of deploying, operating, and scaling caching services easier.
 
-**TL;DR:** Caching is an essential scaling strategy - it ensures the server sends back a timely response to your user before they decide to go to another website. Additionally, if a microservice is down, having cached versions available makes for a more seamless user experience. In short, implement caching to improve your application's overall user experience.
 
 **Resources:**
 
