@@ -8,23 +8,13 @@ Gateway Service Zuul is fully implemented in our application. Zuul is built to e
 
 # Implementation
 
-Add dependencies to the pom.xml like so: 
+* Add dependencies to the pom.xml 
 
-* <dependency>
-  *  <groupId>org.springframework.cloud</groupId>
-
-   * <artifactId>spring-cloud-starter-zuul</artifactId>
-
-   * <version>1.0.4.RELEASE</version>
-
-* </dependency>
-
-Annotate main class with @EnableZuulproxy like so:
+* Annotate main class with @EnableZuulproxy like so:
 
 @EnableZuulProxy
 
 @EnableEurekaClient
-
 
 @SpringBootApplication
 
@@ -35,17 +25,9 @@ public class GatewayServiceApplication {
 
 	}
 
-Then create a application.yml file like so:
+* Then configure  application.properties.
 
-server:
-
-  port: 8765
-
-spring:
-
-  application:
-
-    name: gateway-server
+* Configure bootstrap.yml.
 
 # Endpoints
 
