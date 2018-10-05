@@ -12,9 +12,10 @@ Memcached and Redis are two available caching systems to consider. While Memcach
 
 ElastiCache is one of Amazon's web services that is compatible with both Memcached and Redis. Using ElastiCache makes the process of deploying, operating, and scaling caching services easier.
 
-**TL;DR:** Implement caching if you want to improve user experience
+**TL;DR:** Caching is an essential scaling strategy - it ensures the server sends back a timely response to your user before they decide to go to another website. Additionally, if a microservice is down, having cached versions available makes for a more seamless user experience. In short, implement caching to improve your application's overall user experience.
 
-**Resources:**<br>
+**Resources:**
+
 _how to implement hystrix:_
 <br>
 https://thepracticaldeveloper.com/2017/06/27/hystrix-fallback-with-zuul-and-spring-boot/<br>
