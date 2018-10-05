@@ -12,8 +12,11 @@ Add dependencies to the pom.xml like so:
 
 * <dependency>
   *  <groupId>org.springframework.cloud</groupId>
+
    * <artifactId>spring-cloud-starter-zuul</artifactId>
+
    * <version>1.0.4.RELEASE</version>
+
 * </dependency>
 
 Annotate main class with @EnableZuulproxy like so:
@@ -32,22 +35,16 @@ public class GatewayServiceApplication {
 
 	}
 
-Configure discovery client in bootstrap.yml like so:
-
-cloud:
-    consul:
-      discovery:
-        prefer-ip-address: true
-      host: "localhost"
-      port: 8500
-
 Then create a application.yml file like so:
 
 server:
+
   port: 8765
 
 spring:
+
   application:
+
     name: gateway-server
 
 # Endpoints
